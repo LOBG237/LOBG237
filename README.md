@@ -10,7 +10,7 @@ I'm looking for a **working student position (Werkstudent)** in software develop
 ### 🛠️ Skills
 
 - **Programming:** Java, C, HTML, CSS, JavaScript, SystemVerilog
-- **Tools:** IntelliJ IDEA, Git, Maven, JUnit 5, MS Office
+- **Tools:** IntelliJ IDEA, Maven, JUnit 5, MS Office
 - **Coursework:** Algorithms and Data Structures, Object-Oriented Programming (Java), Digital Logic, Computer Organization, Automata and Formal Languages
 
 ### 🌍 Languages
