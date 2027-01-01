@@ -19,4 +19,4 @@ French (native) · German (C1, DSH-2) · English (good)
 
 ### 📫 Contact
 
-[LinkedIn](https://www.linkedin.com/in/jason-franck-keugwa-5743a128a)
+[LinkedIn](https://www.linkedin.com/in/jason-keugwa)
